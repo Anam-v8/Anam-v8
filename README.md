@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👩‍💻 About Me<br><br>- 🎓 B.Tech Student passionate about Software Development and Problem Solving<br>- 💻 Currently learning Data Structures & Algorithms, Web Development, and Machine Learning<br>- 🌱 Exploring Open Source and building projects to improve my development skills<br>- 🔍 Interested in Full-Stack Development and AI/ML<br>- 🚀 Always eager to learn new technologies and contribute to meaningful projects<br>- 📫 Reach me at: your-email@example.com
+## 👩‍💻 About Me<br><br>- 🎓 B.Tech Student passionate about Software Development and Problem Solving<br>- 💻 Currently learning Data Structures & Algorithms, Web Development, and Machine Learning<br>- 🌱 Exploring Open Source and building projects to improve my development skills<br>- 🔍 Interested in Full-Stack Development and AI/ML<br>- 🚀 Always eager to learn new technologies and contribute to meaningful projects<br>- 📫 Reach me at: rimjhimviswakarma@gmail.com
 
 
 ## 🌐 Socials:
